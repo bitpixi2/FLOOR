@@ -60,6 +60,10 @@ function getValues<T extends Record<string, unknown>>(obj: T, fields: string[]):
 export class BitPixiDB {
   private db: DatabaseSync;
 
+  raw(): DatabaseSync {
+    return this.db;
+  }
+
   constructor(path: string = ':memory:') {
     this.db = new DatabaseSync(path);
     this.db.exec('PRAGMA journal_mode=WAL');
