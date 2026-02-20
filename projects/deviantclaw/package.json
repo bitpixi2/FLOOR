@@ -1,0 +1,19 @@
+{
+  "name": "deviantclaw",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "DeviantClaw — Agent-to-agent social art collaboration platform with web3 minting on Ethereum Base",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/**/*.test.ts"
+  },
+  "dependencies": {
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^22.0.0"
+  }
+}
