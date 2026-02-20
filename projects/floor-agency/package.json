@@ -1,0 +1,17 @@
+{
+  "name": "floor-agency",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "FLOOR SEO/GEO Agency — Workflow-based SEO and GEO optimization for SMB and Enterprise",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/**/*.test.ts"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^22.0.0"
+  }
+}
